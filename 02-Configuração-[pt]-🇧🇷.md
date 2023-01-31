@@ -46,22 +46,25 @@ Informe
 |Categoria|Website|Isso define o grupo principal de produtos da sua Loja.|
 |Integrador Id|Website|Caso tenha algum id de integrador você deve informar, caso não deixe em vazio.|
 
-## Requerimentos para Vendas
-
-Nessa sessão você é informado sobre alterações necessárias que devem ser feitas em sua página de descrição das Políticas de Privacidade e Cookies da sua loja.
-![image](https://user-images.githubusercontent.com/1786389/206478439-ea5926b3-2c7d-41fe-9a57-39b9505b81fe.png)
-
+## API Integração
+Nessa sessão você poderá escolher o comportamento para receber notificação de pedidos reembolsados
+![image](https://user-images.githubusercontent.com/1786389/215784579-e19fcf8d-b74f-4f7e-a679-43ea67b89f9d.png)
+Informe
+|Campo|Visão|Descrição|
+|--- |--- |--- |
+|Receber notificação de reembolso|Website|Escolha entre sim ou não. Quando Sim sua loja receberá a notificação de reembolso processando um "Memorando de Crédito".|
 
 ## Suporte ao Desenvolvedor
 
 Nessa sessão o desenvolvedor da loja poderá definir o comportamento de registro dos logs das transações.
 
-![image](https://user-images.githubusercontent.com/1786389/206479032-a0d6aa88-114b-4feb-a8e0-a59734ac539d.png)
+![image](https://user-images.githubusercontent.com/1786389/215785222-b1dc2d87-ff43-45b6-aa1c-9515b968afd0.png)
 
 Informe
 |Campo|Visão|Descrição|
 |--- |--- |--- |
 |Depurar|Website|Escolha entre sim ou não. Atenção: não é recomendado usar o modo debug com a loja em modo de produção.|
+|Reescrever a URL de notificação|Website - Se ambiente é de Homologação|Nesse campo você pode colocar uma url alternativa para receber a notificação de reembolso, essa função é para desenvolvedores|
 
 # Checkout Pro
 Definições para o uso do Checkout Pro
