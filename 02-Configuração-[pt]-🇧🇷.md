@@ -69,7 +69,7 @@ Informe
 # Checkout Pro
 Definições para o uso do Checkout Pro
 
-![image](https://user-images.githubusercontent.com/1786389/206480080-df508835-bb80-4e9b-92cb-79ec7f159c65.png)
+![image](https://user-images.githubusercontent.com/1786389/215786031-181c270e-b783-4b7f-b64b-8e7604792bf3.png)
 
 ## Configuração Geral
 
@@ -79,7 +79,9 @@ Informe
 |Habilitado|Website|Escolha entre sim ou não. Define se o método de pagamento estará disponível para uso.|
 |Título|Website|Define se o nome do meio de pagamento no checkout.|
 |Prazo limite para pagamento|Website|Informe números inteiros (exemplo: informe 1 **ou** 5, para que o cliente tenha 1 dia ou 5 dias úteis, respectivamente, para concluir esse pagamento). Essa opção define o prazo **máximo** que o cliente tem para concluir esse pagamento.|
+|Usar modo binário|Website|Quando ativo o pagamento por cartão só será aceito mediante a imediata aprovação.|
 |Visualização da conclusão de pagamento|Website|Escolha entre Modal ou Redirecionamento. Em Modal, o cliente irá concluir via modal na tela de checkout. Já em Redirecionamento, o cliente será redirecionado para o site do Mercado Pago|
+|Limite de Parcelas|Website|Defina o número máximo de parcelas aceitas.|
 |Método excluído|Website|Você tem a opção de desativar algumas formas de pagamento, para isso selecione os métodos de pagamento que você **NÃO** deseja aceitar.|
 
 ### Customizações e Estilos
