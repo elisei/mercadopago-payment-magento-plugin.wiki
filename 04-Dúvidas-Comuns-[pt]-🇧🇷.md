@@ -34,7 +34,7 @@ crontab -e
 <i>Quais os status de Pedido?</i>
 </summary>
 
-Por favor, consulte [esse artigo](https://github.com/mercadopago/payment-magento/wiki/03-Gest%C3%A3o-de-Status-%5Bpt%5D-%F0%9F%87%A7%F0%9F%87%B7).
+Por favor, consulte [esse artigo](https://github.com/mercadopago/payment-magento-plugin/wiki/03-Gest%C3%A3o-de-Status-%5Bpt%5D-%F0%9F%87%A7%F0%9F%87%B7).
 
 </details>
 

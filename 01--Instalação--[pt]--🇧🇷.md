@@ -46,9 +46,9 @@ mkdir app/code/MercadoPago/PaymentMagento
 
 2. Faça download de acordo com a versão usada:
 
-[Magento 2.3.x](https://github.com/mercadopago/payment-magento/archive/refs/heads/Magento@2.3.zip) 
+[Magento 2.3.x](https://github.com/mercadopago/payment-magento-plugin/archive/refs/heads/Magento@2.3.zip) 
 
-[Magento 2.4.x](https://github.com/mercadopago/payment-magento/archive/refs/heads/main.zip)
+[Magento 2.4.x](https://github.com/mercadopago/payment-magento-plugin/archive/refs/heads/main.zip)
 
 Descompacte o arquivo recebido.
 
@@ -71,7 +71,7 @@ git clone git@github.com:mercadopago/payment-magento.git app/code/MercadoPago/Pa
 ```
 #### Por http
 ```sh
-git clone https://github.com/mercadopago/payment-magento.git app/code/MercadoPago/PaymentMagento
+git clone https://github.com/mercadopago/payment-magento-plugin.git app/code/MercadoPago/PaymentMagento
 ```
 
 2. Registrar o módulo
