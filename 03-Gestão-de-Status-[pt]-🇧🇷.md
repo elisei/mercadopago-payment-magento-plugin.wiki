@@ -58,11 +58,9 @@ Aplica-se aqui apenas a visão atuação do Mercado Pago.
 |Boleto|canceled|canceled|Nesse fluxo é criada uma fatura definida como paga.|
 |Casas Lotéricas|canceled|canceled|Nesse fluxo é criada uma fatura definida como paga.|
 
-### Quando o Pedido foi Reembolsado
+### Quando o Pedido foi Reembolsado no Mercado Pago
 
-> Não há uma comunicação de reembolsos feitos exclusivamente na conta do Mercado Pago.
-
-> O reembolso deve ser efetuado diretamente da sua loja.
+É criada a Nota de Crédito (Memorando de Crédito) seja no valor total ou parcial.
 
 #### Reembolso total
 
