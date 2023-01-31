@@ -95,6 +95,20 @@ Informe
 |Cor do Header|Website|Um valor Hexadecimal (exemplo #009ee3). Define a cor do header no modal.|
 |Cores dos Elementos|Website|Um valor Hexadecimal (exemplo #009ee3). Define a cor de diversos elementos (como por exemplo o botão) no modal.|
 
+### Tags de Conversão
+Nessa sessão você pode configurar suas tags de conversão para serem implementadas no ambiente de pagamento do Mercado Pago.
+
+![image](https://user-images.githubusercontent.com/1786389/215786903-79a2fd31-e601-447b-a34e-2cdd7255ea24.png)
+
+Informe
+|Campo|Visão|Descrição|
+|--- |--- |--- |
+|Ativar pixel do Facebook|Website|Sim ou Não|
+|Facebook|Website|Você deve inserir o Id da sua Tag de Conversão|
+|Ativar pixel do Google|Website|Sim ou Não|
+|Google Ads - Id|Website|Você deve inserir o Id da sua Tag de Conversão|
+|Google Ads - Label|Website|Você deve inserir o Label da sua Tag de Conversão|
+
 ### Definição comuns da plataforma
 Aqui você pode definir algumas características gerais da plataforma para o uso desse meio de pagamento.
 
