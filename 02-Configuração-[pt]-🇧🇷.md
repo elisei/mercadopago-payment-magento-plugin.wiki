@@ -129,7 +129,7 @@ Aqui você configura todos os métodos de pagamento transparentes.
 ## Cartão de Crédito
 Configura o comportamento para vendas com Cartão de Crédito ou Débito em sua loja
 
-![image](https://user-images.githubusercontent.com/1786389/206485537-037c170a-6a00-483a-a1a1-3b999d14c0c9.png)
+![image](https://user-images.githubusercontent.com/1786389/215787914-be8bf9ed-18e9-4a1b-a44b-2038df24a9b2.png)
 
 #### Configuração Geral
 
@@ -140,7 +140,8 @@ Informe
 |Habilitado|Website|Escolha entre sim ou não. Define se o método de pagamento estará disponível para uso.|
 |Título|Website|Define se o nome do meio de pagamento no checkout.|
 |Habilitar Cofre|Website|Quando Habilitado o consumidor pode salvar ou usar o cartão para um uso futuro.|
-|Ação de Pagamento|Website|Essa configuração irá definir o comportamento de como o Mercado Pago irá processar o pedido, sendo: "Autorização e captura imediata" um fluxo em que não requer nenhuma ação futura, nesse cenário o cliente paga e o Mercado Pago já retira o valor do saldo do cartão. Já para a opção "Autorização e captura futura" o Mercado Pago irá apenas sensibilizar o valor no saldo do cliente e somente após a sua ação manual é que o valor será capturado de fato.
+|Ação de Pagamento|Website|Essa configuração irá definir o comportamento de como o Mercado Pago irá processar o pedido, sendo: "Autorização e captura imediata" um fluxo em que não requer nenhuma ação futura, nesse cenário o cliente paga e o Mercado Pago já retira o valor do saldo do cartão. Já para a opção "Autorização e captura futura" o Mercado Pago irá apenas sensibilizar o valor no saldo do cliente e somente após a sua ação manual é que o valor será capturado de fato.|
+|Usar modo binário|Website|Define se irá aceitar apenas pagamentos onde o status final é recebido imediatamente.|
 
 #### Captura de dados do cliente no formulário de pagamento
 Ative esta função para capturar documentos de clientes com um campo adicional no formulário de pagamento.
